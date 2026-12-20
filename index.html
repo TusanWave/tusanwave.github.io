@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TusanWave — Developer Journal</title>
+<meta name="description" content="TusanWave 的跨平台开发笔记。Field notes on building software for Android, macOS, Windows and the web.">
+<meta name="theme-color" content="#090909">
+<link rel="icon" href="mark.svg"><link rel="preload" href="fonts/anton.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="blog.css">
+<script defer src="forms.js"></script><script defer src="posts.js"></script><script defer src="journal.js"></script>
+</head>
+<body>
+<header class="frame">
+<a href="#home" class="brand" aria-label="TusanWave home"><svg viewBox="0 0 74 42" aria-hidden="true"><path fill="currentColor" d="M1 3H41L37 12H25L14 39H4L15 12H1ZM43 3H53L43 27H48L58 3H67L57 27H62L72 3H74V21L66 39H28Z"/></svg></a>
+<div class="identity"><b>TusanWave</b><span>Developer Journal</span></div>
+<nav aria-label="Primary"><a href="#writing">Writing</a><a href="#projects">Projects</a><a href="#about">About</a></nav>
+<div class="clock"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20M4 6.5h16M4 17.5h16"/></svg><time>UTC+8</time></div>
+<a class="git" aria-label="GitHub" target="_blank" rel="noopener" href="https://github.com/TusanWave">GitHub <span>↗</span></a>
+<button id="lang" aria-label="Switch to English">EN</button>
+<button id="theme" aria-label="切换明暗模式" title="Toggle contrast"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path fill="currentColor" d="M12 3a9 9 0 0 0 0 18Z"/></svg></button>
+</header>
+<main id="home">
+<section class="hero frame">
+<div class="stage">
+<canvas id="form" aria-label="Interactive generative sculpture"></canvas>
+<i class="cross tl"></i><i class="cross tr"></i>
+<div class="figure"><span id="number">FIG. 01</span><i></i><span id="shape">Torus Knot</span></div>
+<div class="controls">
+<button id="prev" aria-label="Previous form"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+<button id="pause" aria-label="Pause animation"><svg viewBox="0 0 24 24"><path d="M9 5v14m6-14v14" stroke-width="3"/></svg></button>
+<button id="next" aria-label="Next form"><svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+</div>
+</div>
+<div class="rail"><span data-en="Cross-platform development">跨平台软件开发</span><i></i><span>Kotlin &nbsp;/&nbsp; JavaScript &nbsp;/&nbsp; Python &nbsp;/&nbsp; C#</span></div>
+<h1 aria-label="TusanWave"><svg aria-hidden="true" viewBox="0 0 1300 176" preserveAspectRatio="none"><text x="0" y="166" textLength="603" lengthAdjust="spacingAndGlyphs">TUSAN</text><g transform="translate(682 88)"><path id="star" d="M-58-9H58V9H-58ZM-9-58H9V58H-9ZM-47-34L-34-47 47 34 34 47ZM34-47L47-34-34 47-47 34Z" fill-rule="nonzero"/></g><text x="756" y="166" textLength="544" lengthAdjust="spacingAndGlyphs">WAVE</text></svg></h1>
+<a href="#writing" class="scroll"><span>Scroll to explore</span><svg viewBox="0 0 24 24"><path d="M12 2v19m-7-7 7 7 7-7"/></svg><i></i><span>© TusanWave 2026</span></a>
+</section>
+<div id="sections" class="frame">
+<div class="walls" aria-hidden="true"></div>
+<section id="writing" class="block">
+<div class="heading"><h2>Writing</h2><span data-en="Field notes">开发手记</span><button id="search" aria-label="Search articles"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span data-en="Search">搜索</span><kbd>/</kbd></button></div>
+<div id="lookup" hidden><input type="search" id="query" placeholder="搜索标题、语言或主题" data-placeholder="Search titles, languages or topics"><button id="clear" aria-label="Close search">×</button></div>
+<div id="entries"></div>
+</section>
+<section id="projects" class="block"><div class="heading"><h2>Projects</h2><span data-en="Open source">开源项目</span></div>
+<div class="projectlist">
+<a target="_blank" rel="noopener" href="https://github.com/TusanWave/GitHub-Brief-Kit"><span>JavaScript / Electron</span><h3>GitHub Brief Kit ↗</h3><p data-en="Turn pull requests, issues and releases into bilingual posters on desktop or in CI.">将 PR、Issue 和版本发布记录生成双语海报，支持桌面端和 GitHub Actions。</p></a>
+<a target="_blank" rel="noopener" href="https://github.com/bileizhen/CurrentMusicX/pull/424"><span>Kotlin / C / Objective-C</span><h3>CurrentMusicX ↗</h3><p data-en="A desktop port for macOS and Windows with shared Kotlin code and native audio.">流声音乐桌面移植。共享 Kotlin 业务逻辑，分别接入 macOS 和 Windows 原生音频。</p></a>
+</div></section>
+<section id="about" class="block"><div class="heading"><h2>About</h2><span data-en="Profile">关于</span></div>
+<p data-en="TusanWave, a software developer working across Android, macOS, Windows and the web. This journal follows the code from a first prototype to a shipped build, with particular attention to native interfaces, motion and performance.">这里是 TusanWave 的开发日志，记录从原型到安装包之间的细节。常用 Kotlin、JavaScript 和 Python，在需要贴近系统的地方写 C、C# 和 Objective-C。最近在研究桌面交互、原生音频与网页性能。</p>
+<a href="https://github.com/TusanWave" target="_blank" rel="noopener">github.com/TusanWave ↗</a></section>
+</div></main>
+<article id="reader" class="frame" hidden></article>
+<footer class="frame"><span>© 2026 TusanWave</span><a href="#home">Back to top ↑</a></footer>
+</body></html>
